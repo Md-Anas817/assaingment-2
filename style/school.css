@@ -1,0 +1,864 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+
+
+.quicksand-font{
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+body{
+    background-image: url(../assets/bg.png);
+}
+
+header, .banner, .curriculum, .story, .footer{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* navber styles */
+
+.nevbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0px 100px 0px;
+}
+    .nav-container-1{
+        display: flex;
+        width: 202px;
+        height: 62px;
+        justify-content: space-between;
+        align-items: center;
+    }
+        .nav-img{
+            width: 62px;
+            height: 62px;
+        }
+        .nav-name{
+            font-size: 2rem;
+            font-weight: bold;
+            color: black;
+        }
+        #icon1{
+            display: none;
+        }
+    .nav-container-2{
+        display: flex;
+        justify-content: space-between;
+        width: 387px;
+        height: 36px;
+    }
+        .nav-link1{
+            font-size: 1.25rem;
+            color: orange;
+            font-weight: bold;
+        }
+        .nav-link2{
+            font-size: 1.25rem;
+            color: skyblue;
+            font-weight: bold;
+        }
+        .nav-link3{
+            font-size: 1.25rem;
+            color: #05D4DF;
+            font-weight: bold;
+        }
+        .nav-link4{
+            font-size: 1.25rem;
+            color: #5D58EF;
+            font-weight: bold;
+        }
+
+        .nav-link1:hover,
+        .nav-link2:hover,
+        .nav-link3:hover,
+        .nav-link4:hover,
+        .nav-btn:hover,
+        .banner-btn,
+        .content-btn,
+        .content-btn-2,
+        .content-btn-3,
+        .story-btn,
+        .curriculum-icon button{
+            cursor: pointer;
+        }
+    .nav-btn{
+        width: 197px;
+        height: 50px;
+        background-color: orange;
+        border: none;
+        border-radius: 12px;
+        font-size: 1.25rem;
+        font-weight: 500;
+        color: white;
+    }
+
+
+/* banner styles */
+.banner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 100px;
+}
+    .banner-container{
+        max-width: 640px;
+    }
+        .banner-title{
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: black;
+        }
+            #orange{
+                color: orange;
+            }
+            #skyblue{
+                color: rgb(65, 200, 253);
+            }
+        .banner-content{
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: black;
+        }
+        .banner-btn{
+            width: 197px;
+            height: 50px;
+            border: none;
+            border-radius: 12px;
+            background-color: black;
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: white;
+        }
+    .banner-img{
+        max-width: 470px;
+        height: 575px;
+    }    
+        .banner-image{
+            width: 100%;
+        }
+
+
+/* curriculum styles */
+
+.curriculum{
+    /* text-align: center; */
+    margin-bottom: 100px;
+}
+    .curriculum-title{
+        width: 471px;
+        height: 60px;
+        font-size: 2.875rem;
+        font-weight: bold;
+        color: black;
+        margin: 40px auto;
+    }
+    .curriculum-container{
+       display: flex;
+       justify-content: space-between;
+    }
+        .curriculum-content-1{
+            width: 380px;
+            text-align: center;
+            border: 1px solid #cbeefd;
+            border-radius: 20px;
+            background: linear-gradient(
+                0deg,
+                 #e6f6fd00,
+                 #e6f6fd00,
+                 #c7eefd9d
+                ), url("../assets/hero-bg.png");
+        }
+            .content-img{
+                max-width: 136px;
+                margin: 30px auto;
+            }
+                .content-image{
+                    width: 100%;
+                }
+            .content-title{
+                font-size: 1.56rem;
+                font-weight: bold;
+                margin: 32px auto;
+            }
+            .content-description{
+                font-size: 0.9rem;
+                font-weight: 500;
+                color: #808080;
+                max-width: 290px;
+                margin: 0 auto;
+            }
+            .content-btn{
+                font-size: 1rem;
+                font-weight: bold;
+                color: #64C8FF;
+                border: none;
+                background-color: white;
+                margin: 40px auto;
+            }
+        .curriculum-content-2{
+            width: 380px;
+            text-align: center;
+            border: 1px solid #faeac8;
+            border-radius: 20px;
+            background: linear-gradient(
+                0deg,
+                 #f0ede500,
+                 #f0ede500,
+                 #f8ecd2dc
+                ), url("../assets/hero-bg.png");
+        }
+            .content-btn-2{
+                font-size: 1rem;
+                font-weight: bold;
+                color: #F0AA00;
+                border: none;
+                background-color: white;
+                margin: 40px auto;
+            }
+         .curriculum-content-3{
+            width: 380px;
+            text-align: center;
+            border: 1px solid #e3cffd;
+            border-radius: 20px;
+            background: linear-gradient(
+                0deg,
+                 #f2e8ff00,
+                 #e8d8fd00,
+                 #F2E8FF
+                ), url("../assets/hero-bg.png");
+        }
+            .content-btn-3{
+                font-size: 1rem;
+                font-weight: bold;
+                color: #8700FF;
+                border: none;
+                background-color: white;
+                margin: 40px auto;
+            }
+    .curriculum-icon{
+        width: 130px;
+        height: 60px;
+        justify-content: space-between;
+        margin: 70px auto;
+        text-align: center;
+    } 
+        .curriculum-icon button{
+            width: 60px;
+            height: 60px;
+            background-color: orange;
+            color: white;
+            font-size: 24px;
+            border: none;
+            border-radius: 50%;
+        }
+
+
+
+
+
+/* storise styles */
+.pre-story{
+    background-image: linear-gradient(#FFFFFF, #f0d7adcb, #f5b951b6);
+}
+.story{
+    /* margin-bottom: 100px; */
+}
+    .story-title{
+        font-size: 2.857rem;
+        font-weight: bold;
+        color: black;
+        text-align: center;
+        margin: 60px auto 80px;
+    }
+    .story-cotainer{
+        display: flex;
+        justify-content: space-between;
+    }
+        .story-content-1{
+            max-width: 540px;
+            height: 630px;
+            background-color: white;
+            border-radius: 20px;
+
+        }
+            .story1-img{
+                max-width: 540px;
+            }
+                .story1-image{
+                    width: 100%;
+                    border-radius: 20px 20px 0px 0px;
+                }
+            .story1-des{
+                margin-left: 38px;
+            }
+                .story1-button{
+                    width: 175px;
+                    height: 48px;
+                    background-color: #3CD8E8;
+                    font-size: 1rem;
+                    font-weight: 450;
+                    color: white;
+                    border-radius: 50px;
+                    border: none;
+                    position: relative;
+                    left: 0px;
+                    top: -30px;
+                }
+                .story1-title{
+                    font-size: 1.5rem;
+                    font-weight: bold;
+                    max-width: 402px;
+                }
+                .story1-descripton{
+                    font-size: 1rem;
+                    font-weight: 500;
+                    max-width: 433px;
+                    color: #666666;
+                    margin: 47px 0px 30px;
+                }
+        .story-content-2{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+            .storise{
+                max-width: 602px;
+                background-color: white;
+                border-radius: 15px;
+            }
+                .stories-img{
+                    max-width: 292px;
+                }
+                    .sories-image{
+                        width: 100%;
+                        border-radius: 15px 15px 0px 0px;
+                    }
+                .storise-button, .storise-button-2{
+                    width: 175px;
+                    height: 40px;
+                    border: none;
+                    border-radius: 50px;
+                    background-color: #95B226;
+                    color: white;
+                    font-size: 1rem;
+                    font-weight: 500;
+                    position: relative;
+                    top: -25px;
+                    left: 35px;
+                }
+                .storise-button-2{
+                    background-color: #5D58F0;
+                }
+                .stories-name{
+                    max-width: 200px;
+                    font-size: 1rem;
+                    font-weight: bold;
+                    color: black;
+                    margin: 20px 35px;
+
+                }
+    .story-button{
+       text-align: center;
+    }            
+    .story-btn{
+        width: 200px;
+        height: 50px;
+        border: none;
+        background-color: black;
+        font-size: 1.25rem;
+        font-weight: bold;
+        border-radius: 12px;
+        color: white;
+        margin: 80px auto 40px;
+    } 
+    
+    
+
+
+
+    /* Footer styles */
+
+footer{
+    background-color: #040133;
+    height: 519px;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+    align-items: center;
+}    
+    .footer-content1{
+
+    }
+        .footer-logo{
+            display: flex;
+            align-items: center;
+        }
+            .footer-img{
+                width: 82px;
+                height: 82px;
+            }
+            .footer-name{
+                font-size: 2.625rem;
+                font-weight: bold;
+                color: #FFFFFF;
+                width: 200px;
+                margin: 0;
+            }
+        .footer-description{
+            max-width: 399px;
+            font-size: 1.25rem;
+            color: #FFFFFF;
+            font-weight: 500;
+        }
+    .footer-content2{
+        
+    }   
+        .foot-title{
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #FFFFFF;
+        }
+        .foot-bar{
+            display: grid;
+            gap: 20px;
+        }
+            .foot-bar a{
+                text-decoration: none;
+                color: #FFFFFF;
+                font-size: 1.25rem;
+                font-weight: 450;
+            }
+    .footer-content3{
+    
+    }
+        .fot-title{
+            font-size: 1.625rem;
+            font-weight: bold;
+            color: #FFFFFF;
+        }
+        .foot-icon{
+            display: flex;
+            justify-content: space-between;
+            width: 200px;
+        }
+            .foot-icon a img{
+                width: 40px;
+                height: 40px;
+            }
+
+
+
+
+
+
+
+
+
+
+
+
+            /* small devise */
+
+
+
+@media screen and (max-width: 800px){
+    /* navber styles */
+
+.nevbar{
+    /* display: flex; */
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    margin: 0px 0px 25px 0px;
+    justify-content: center;
+ 
+}
+    .nav-container-1{
+        display: flex;
+        width: 576px;
+        height: 62px;
+        justify-content: space-between;
+        align-items: center;
+        align-content: center;
+        border: 1px solid orange;
+        padding: 10px;
+        
+    }
+    .nav-img{
+        width: 62px;
+        height: 62px;
+    }
+    .nav-icon #icon1{
+        display: contents;
+        width: 30px;
+        height: 30px;
+    }
+    .nav-name{
+        display: none;
+    }
+    .nav-container-2{
+        display: none;
+    }
+        
+
+        .nav-link1:hover,
+        .nav-link2:hover,
+        .nav-link3:hover,
+        .nav-link4:hover,
+        .nav-btn:hover,
+        .banner-btn,
+        .content-btn,
+        .content-btn-2,
+        .content-btn-3,
+        .story-btn,
+        .curriculum-icon button{
+            cursor: pointer;
+        }
+    .nav-btn{
+    display: none;
+    }
+
+
+
+
+
+
+
+    /* banner styles */
+.banner{
+    display: flex;
+    flex-direction: column-reverse;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+    .banner-container{
+        max-width: 640px;
+    }
+        .banner-title{
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: black;
+        }
+            #orange{
+                color: orange;
+            }
+            #skyblue{
+                color: rgb(65, 200, 253);
+            }
+        .banner-content{
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: black;
+        }
+        .banner-btn{
+            width: 197px;
+            height: 50px;
+            border: none;
+            border-radius: 12px;
+            background-color: black;
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: white;
+        }
+    .banner-img{
+        max-width: 470px;
+        height: 575px;
+    }    
+        .banner-image{
+            width: 100%;
+        }
+
+
+
+
+
+
+
+
+        /* curriculum styles */
+
+.curriculum{
+    /* text-align: center; */
+    margin-bottom: 100px;
+    text-align: center;
+}
+    .curriculum-title{
+        max-width: 471px;
+        height: 60px;
+        font-size: 2rem;
+        font-weight: bold;
+        color: black;
+        margin: 40px auto;
+    }
+    .curriculum-container{
+       display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+        .curriculum-content-1{
+            width: 380px;
+            text-align: center;
+            border: 1px solid #cbeefd;
+            border-radius: 20px;
+            background: linear-gradient(
+                0deg,
+                 #e6f6fd00,
+                 #e6f6fd00,
+                 #c7eefd9d
+                ), url("../assets/hero-bg.png");
+        }
+            .content-img{
+                max-width: 136px;
+                margin: 30px auto;
+            }
+                .content-image{
+                    width: 100%;
+                }
+            .content-title{
+                font-size: 1.56rem;
+                font-weight: bold;
+                margin: 32px auto;
+            }
+            .content-description{
+                font-size: 0.9rem;
+                font-weight: 500;
+                color: #808080;
+                max-width: 290px;
+                margin: 0 auto;
+            }
+            .content-btn{
+                font-size: 1rem;
+                font-weight: bold;
+                color: #64C8FF;
+                border: none;
+                background-color: white;
+                margin: 40px auto;
+            }
+        .curriculum-content-2{
+            width: 380px;
+            text-align: center;
+            border: 1px solid #faeac8;
+            border-radius: 20px;
+            background: linear-gradient(
+                0deg,
+                 #f0ede500,
+                 #f0ede500,
+                 #f8ecd2dc
+                ), url("../assets/hero-bg.png");
+        }
+            .content-btn-2{
+                font-size: 1rem;
+                font-weight: bold;
+                color: #F0AA00;
+                border: none;
+                background-color: white;
+                margin: 40px auto;
+            }
+         .curriculum-content-3{
+            width: 380px;
+            text-align: center;
+            border: 1px solid #e3cffd;
+            border-radius: 20px;
+            background: linear-gradient(
+                0deg,
+                 #f2e8ff00,
+                 #e8d8fd00,
+                 #F2E8FF
+                ), url("../assets/hero-bg.png");
+        }
+            .content-btn-3{
+                font-size: 1rem;
+                font-weight: bold;
+                color: #8700FF;
+                border: none;
+                background-color: white;
+                margin: 40px auto;
+            }
+    .curriculum-icon{
+        display: none;
+    } 
+       
+
+
+
+
+
+
+
+    /* storise styles */
+.pre-story{
+    background-image: linear-gradient(#FFFFFF, #f0d7adcb, #f5b951b6);
+    /* width: 100%; */
+}
+.story{
+    /* margin-bottom: 100px; */
+}
+    .story-title{
+        font-size: 2.857rem;
+        font-weight: bold;
+        color: black;
+        text-align: center;
+        margin: 60px auto 80px;
+    }
+    .story-cotainer{
+        /* display: flex; */
+        /* justify-content: space-between; */
+    }
+        .story-content-1{
+            display: none;
+
+        }
+            
+        .story-content-2{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 0 auto;
+        }
+            .storise{
+                max-width: 602px;
+                background-color: white;
+                border-radius: 15px;
+            }
+                .stories-img{
+                    max-width: 292px;
+                }
+                    .sories-image{
+                        width: 100%;
+                        border-radius: 15px 15px 0px 0px;
+                    }
+                .storise-button, .storise-button-2{
+                    width: 100px;
+                    height: 30px;
+                    border: none;
+                    border-radius: 50px;
+                    background-color: #95B226;
+                    color: white;
+                    font-size: 0.6rem;
+                    font-weight: 500;
+                    position: relative;
+                    top: -25px;
+                    left: 15px;
+                }
+                .storise-button-2{
+                    background-color: #5D58F0;
+                }
+                .stories-name{
+                    max-width: 200px;
+                    font-size: 1rem;
+                    font-weight: bold;
+                    color: black;
+                    margin: 20px 35px;
+
+                }
+    .story-button{
+       text-align: center;
+    }            
+    .story-btn{
+        max-width: 200px;
+        max-height: 50px;
+        border: none;
+        background-color: black;
+        font-size: 1.25rem;
+        font-weight: bold;
+        border-radius: 12px;
+        color: white;
+        margin: 80px auto 40px;
+    } 
+
+
+
+
+
+
+
+
+
+
+
+    /* Footer styles */
+
+footer{
+    background-color: #040133;
+    max-width: 800px;
+    height: 100%;
+}
+.footer{
+    max-width: 550px;
+    padding: 25px;
+    display: flex;
+    /* align-items: flex-start; */
+    flex-direction: column;
+    height: 700px;
+    margin: 0 auto;
+    align-items: start;
+}    
+    .footer-content1{
+
+    }
+        .footer-logo{
+            display: flex;
+        }
+            .footer-img{
+                width: 82px;
+                height: 82px;
+            }
+            .footer-name{
+                font-size: 2.625rem;
+                font-weight: bold;
+                color: #FFFFFF;
+                width: 200px;
+                margin: 0;
+            }
+        .footer-description{
+            max-width: 399px;
+            font-size: 1.25rem;
+            color: #FFFFFF;
+            font-weight: 500;
+        }
+    .footer-content2{
+
+    }   
+        .foot-title{
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #FFFFFF;
+        }
+        .foot-bar{
+            display: grid;
+            gap: 20px;
+        }
+            .foot-bar a{
+                text-decoration: none;
+                color: #FFFFFF;
+                font-size: 1.25rem;
+                font-weight: 450;
+            }
+    .footer-content3{
+    
+    }
+        .fot-title{
+            font-size: 1.625rem;
+            font-weight: bold;
+            color: #FFFFFF;
+        }
+        .foot-icon{
+            display: flex;
+            justify-content: space-between;
+            width: 200px;
+        }
+            .foot-icon a img{
+                width: 40px;
+                height: 40px;
+            }
+
+
+
+}
